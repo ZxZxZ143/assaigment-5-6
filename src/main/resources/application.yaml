@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: recomendation
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ass5
+    username: postgres
+    password: 123
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  liquibase:
+    enabled: true
+    change-log: classpath:/db/changelog/master-changelog.yaml
+
+weather:
+  props:
+    url: https://api.openweathermap.org/data/2.5/weather?lat=43.238949&lon=76.889709&appid=75caaba67978fcd1f659d8f3584d9b50&units=metric&lang=ru
